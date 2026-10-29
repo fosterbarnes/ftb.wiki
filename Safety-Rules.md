@@ -29,7 +29,7 @@ same way.
 | Delete ticket | `action/deletetickets.c` | System tickets blocked; "Delete unused tickets" keeps them and reports the count |
 | Delete system save data | `action/deletesystemsavedata.c` | Always (every system save is system data) |
 | Delete shared ext save data | `action/deleteextsavedata.c` | Shared ext data only |
-| Install ticket | `action/installtickets.c`, `action/installurl.c` | `safety_check_title` on the ticket's own title ID |
+| Install ticket | `action/ticketinstall.c` (`ticket_install_begin`), used by `installtickets.c` and `installurl.c` | `safety_check_title` on the ticket's own title ID |
 | Install CIA | `action/ciainstall.c` (`cia_install_begin`), used by `installcias.c` and `installurl.c` | `safety_confirm_install` on the title ID from the CIA's first block; `installcias.c` also drops system CIAs before its confirmation while locked and counts them |
 | File browser | `files.c` (`files_read_only`) | CTR NAND, TWL NAND, system save data, shared ext data list only Copy, Copy all contents, and installs while locked |
 

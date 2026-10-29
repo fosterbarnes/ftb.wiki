@@ -95,7 +95,8 @@ populate task finishes.
 steps that move no bytes. Data ops block sleep while they run.
 
 CIA installs from the SD card (`action/installcias.c`) and from URLs (`action/installurl.c`) share
-`action/ciainstall.{c,h}`: change install rules there, never in one caller.
+`action/ciainstall.{c,h}`: change install rules there, never in one caller. Ticket installs share
+`action/ticketinstall.{c,h}` the same way (lock, backup of the old tickets, restore on failure).
 
 ## Title Manager and the title cache
 

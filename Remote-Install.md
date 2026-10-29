@@ -10,7 +10,9 @@ FTB downloads each URL and looks at the file itself, not its name:
 | Ticket | Installed as a ticket |
 | 3DSX or SMDH | Saved to `sdmc:/3ds/<name>/<name>.3dsx` (or `.smdh`), named after the URL's file name |
 
-CIA and ticket installs of system titles follow the [System Changes](System-Changes) lock.
+CIA and ticket installs of system titles follow the [System Changes](System-Changes) lock. A
+ticket that fails to install puts the title's old tickets back, as in the
+[SD File Browser](SD-File-Browser).
 
 ## Ways to send URLs
 

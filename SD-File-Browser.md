@@ -29,6 +29,10 @@ it. **Paste** copies the clipboard into the selected folder, with a progress bar
 Ticket installs and CIA installs of system titles are blocked while
 [System Changes](System-Changes) is off.
 
+A ticket install replaces the title's current tickets. FTB saves a copy of them first and puts them
+back if the new ticket fails or is cancelled; if they cannot be copied, the install fails and
+nothing is deleted.
+
 ## Other storage
 
 **FBI Legacy** opens the same browser on CTR NAND, TWL NAND, TWL Photo, and TWL Sound, and the Title
