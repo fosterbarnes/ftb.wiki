@@ -1,0 +1,37 @@
+Browse the SD card: copy, paste, rename, delete, make folders, and install CIAs and tickets. It is the
+same screen as FBI's SD browser (also under **FBI Legacy** > **SD**).
+
+## Keys
+
+| Key | Action |
+|---|---|
+| A | Open a folder, or show actions for a file |
+| B | Up one folder; at the root, back to the menu |
+| X | Refresh |
+| SELECT | Options: show hidden files, folders, files, CIAs, tickets |
+
+The first row, **\<current directory\>**, holds the actions for the folder you are in.
+
+## Actions
+
+| On | Actions |
+|---|---|
+| A file | Delete, Rename, Copy, Paste |
+| A CIA | also **Install CIA**, **Install and delete CIA** |
+| A ticket (`.tik`, `.cetk`) | also **Install ticket**, **Install and delete ticket** |
+| \<current directory\> | Copy all contents, Delete all contents, New folder, Delete, Rename, Copy, Paste |
+| \<current directory\> with CIAs | also **Install all CIAs**, **Install and delete all CIAs**, **Delete all CIAs** |
+| \<current directory\> with tickets | also **Install all tickets**, **Install and delete all tickets**, **Delete all tickets** |
+
+**Copy** puts a file or folder on the clipboard; **Copy all contents** puts the folder's contents on
+it. **Paste** copies the clipboard into the selected folder, with a progress bar.
+
+Ticket installs and CIA installs of system titles are blocked while
+[System Changes](System-Changes) is off.
+
+## Other storage
+
+**FBI Legacy** opens the same browser on CTR NAND, TWL NAND, TWL Photo, and TWL Sound, and the Title
+Manager's **Browse Save Data** opens it on a save. While [System Changes](System-Changes) is off,
+CTR NAND, TWL NAND, system save data, and shared extra data open as **Files (Read-only)**: only
+Copy, Copy all contents, and installs are offered.
