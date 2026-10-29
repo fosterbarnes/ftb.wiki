@@ -8,6 +8,7 @@
 - [Title Manager](Title-Manager)
 - [SD File Browser](SD-File-Browser)
 - [FTP Server](FTP-Server)
+- [Receive](Receive)
 - [Remote Install](Remote-Install)
 - [FBI Legacy](FBI-Legacy)
 - [Settings](Settings)

@@ -34,5 +34,8 @@ FBI's theme folder, `sdmc:/fbi/theme/`, is not shared: FTB reads its theme from 
 
 ## Other
 
-- `sdmc:/3ds/<name>/` holds 3DSX and SMDH files installed through [Remote Install](Remote-Install).
+- `sdmc:/3ds/<name>/` holds 3DSX and SMDH files installed through [Remote Install](Remote-Install)
+  or [Receive](Receive).
+- `<file>.part` next to a file sent through [Receive](Receive) is an unfinished transfer. Receive
+  removes it when a transfer fails; one left behind (power lost mid-transfer) is safe to delete.
 - `sdmc:/3ds/FTB.3dsx`, or wherever you put it, is the 3DSX build; **Update** replaces that file.

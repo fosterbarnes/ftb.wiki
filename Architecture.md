@@ -10,11 +10,12 @@ How FTB's code fits together. FTB is C (gnu11) on libctru and citro3d, with the 
 | `source/app` | FTB's screens, actions (`action/`), and list tasks (`task/`). `screens.h` declares every screen's open function. |
 | `source/app/legacy` | FBI-only screens: Titles, Tickets, Ext and System Save Data, Pending Titles, Dump NAND |
 | `source/ftpd` | The FTP server (ftpd, C++) and its C bridge `ftpd.{h,cpp}` |
-| `source/libs` | quirc (QR decoding) and stb_image (PNG only): bug fixes and version updates only |
-| `romfs/` | Built-in theme art and `textcolor.cfg` (see [Theming](Theming)) |
+| `source/app/receive` | [Receive](Receive): the screen (`receive.c`), its network worker (`receiver.c`), and HTTP and path rules that build on a PC too (`receiveproto.c`) |
+| `source/libs` | quirc (QR decoding), qrcodegen (QR encoding), and stb_image (PNG only): bug fixes and version updates only |
+| `romfs/` | Built-in theme art and `textcolor.cfg` (see [Theming](Theming)), and the Receive page `receive.html` |
 | `meta/` | HOME Menu icon, 3D banner, banner sound, launch splash |
 | `.scripts/` | Build, release, and asset scripts |
-| `servefiles/` | Python scripts for [Remote Install](Remote-Install#from-a-pc), shipped in `FTB.zip` |
+| `servefiles/` | Python senders for [Receive](Receive#from-a-pc) (`ftbsend.py`, and FBI's `servefiles.py` and `sendurls.py`), shipped in `FTB.zip` |
 
 The build finds sources recursively, so a new folder needs no `Makefile` change. Includes are
 relative to the including file.

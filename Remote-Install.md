@@ -1,4 +1,5 @@
-Install from the internet or from a PC without copying files to the SD card first.
+Install from links, typed or scanned as a QR code, without copying files to the SD card first. To
+send links or files from a phone or PC, use [Receive](Receive).
 
 ## What it installs
 
@@ -20,7 +21,6 @@ ticket that fails to install puts the title's old tickets back, as in the
 
 | Item | What it does |
 |---|---|
-| Receive URLs over the network | Waits for a PC to send URLs (see [From a PC](#from-a-pc)). The screen shows the 3DS's IP address and port 5000. |
 | Scan QR Code | Scans a QR code that holds one or more URLs. X switches between the outer and inner cameras. |
 | Manually enter URLs | Type URLs, one per line |
 | Repeat last request | Installs the last set of URLs again |
@@ -31,17 +31,6 @@ A single request can hold up to 128 URLs.
 
 ## From a PC
 
-`FTB.zip` includes `servefiles`, Python scripts that serve files from your PC to the 3DS. You need
-[Python](https://www.python.org/downloads/).
-
-1. On the 3DS, open **Remote Install** > **Receive URLs over the network** and note the IP address.
-2. On the PC, run one of:
-   - `python servefiles.py <3DS IP> <file or folder>`: serves the `.cia`, `.tik`, `.cetk`, and
-     `.3dsx` files (a folder: the files directly inside it) from a small web server on port 8080
-     and sends their URLs to the 3DS. Optional extra arguments: `[host IP] [host port]`.
-   - `python sendurls.py <3DS IP> <url> ...`: sends URLs that are already online.
-   - On Windows, drag CIAs or a folder onto `drop cias or folder here.bat`; it asks for the 3DS's
-     IP address.
-3. Confirm the install on the 3DS. Keep the script running until the install finishes.
-
-The 3DS drops a sender that stops sending for 10 seconds. B on the 3DS stops waiting.
+**Receive URLs over the network** moved to [Receive](Receive) in the main menu, which also takes
+files from a browser and from `ftbsend.py`. `servefiles.py`, `sendurls.py`, and Boop work with it
+as they did with FBI.
