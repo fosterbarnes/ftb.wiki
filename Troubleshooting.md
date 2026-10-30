@@ -65,7 +65,7 @@ open after an install, update, or language change loads the changed titles again
 
 ## Installs
 
-**An install stopped halfway (power loss, crash).** The title may be left in **FBI Legacy** >
+**An install stopped halfway (power loss, crash).** The title may be left in **Other FBI Legacy** >
 **Pending Titles**. Delete it there, then install again.
 
 **CIA Installer shows "No CIAs found."** Check **Settings** > **CIA folders**: a folder marked

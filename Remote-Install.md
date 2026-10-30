@@ -1,5 +1,5 @@
 Install from links, typed or scanned as a QR code, without copying files to the SD card first. To
-send links or files from a phone or PC, use [Web Transfer](Web-Transfer).
+send links or files from a phone or PC, use [3DS Web Server](3DS-Web-Server).
 
 ## What it installs
 
@@ -17,7 +17,7 @@ ticket that fails to install puts the title's old tickets back, as in the
 
 ## Ways to send URLs
 
-**Remote Install** in the main menu:
+**Remote Install (FBI Legacy)** in the main menu:
 
 | Item | What it does |
 |---|---|
@@ -31,6 +31,6 @@ A single request can hold up to 128 URLs.
 
 ## From a PC
 
-To send links or files from a browser, use [Web Transfer](Web-Transfer). FBI's
+To send links or files from a browser, use [3DS Web Server](3DS-Web-Server). FBI's
 **Receive URLs over the network**, for `servefiles.py`, `sendurls.py`, and Boop, is in
 [FBI Legacy](FBI-Legacy#receive-urls-over-the-network).

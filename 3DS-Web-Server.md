@@ -1,43 +1,55 @@
 Send files and links to the 3DS, and download files from its SD card, with a browser on a phone or PC
 on the same Wi-Fi.
 
-## Opening Web Transfer
+## Opening 3DS Web Server
 
-Open **Web Transfer** in the main menu. While it is open, the top screen shows the page's address,
+Open **3DS Web Server** in the main menu. While it is open, the top screen shows the page's address,
 for example `URL: http://192.168.1.20/`, and a QR code of it. Scan the code with a phone camera, or
 type the address into any browser on the same network. The page uses port 80, or 8080 when 80 is
 taken; when both are taken the top screen says so.
 
 FBI's PC tools (`servefiles.py`, `sendurls.py`, Boop) send to
-[FBI Legacy > Receive URLs over the network](FBI-Legacy#receive-urls-over-the-network) instead.
+[Other FBI Legacy > Receive URLs over the network](FBI-Legacy#receive-urls-over-the-network) instead.
 
-Without Wi-Fi the top screen shows **Waiting for WiFi...** and Web Transfer starts listening once
+Without Wi-Fi the top screen shows **Waiting for WiFi...** and 3DS Web Server starts listening once
 the console connects. The bottom screen lists what happened, newest first: devices allowed or
 declined, files installed, saved, sent, skipped, or failed, and batches you declined.
 
-B leaves Web Transfer. During a transfer (upload or download), B cancels it instead.
+B leaves 3DS Web Server. During a transfer (upload or download), B cancels it instead.
 
 ## Approving devices
 
-With **Web Transfer devices** set to **Approve new** in [Settings](Settings) (the default), the
-first time a phone or PC browses, downloads, or sends, the 3DS asks
-`Allow 192.168.1.20 to use Web Transfer?`. Yes lets that device in until Web Transfer closes. No
-blocks it until Web Transfer closes, so a page that retries cannot keep asking. Opening the page
-itself never asks. While the 3DS waits for an answer, the page shows "Waiting for the 3DS: approve
-this device there if it asks."
+**3DS Web Server devices** in [Settings](Settings) decides when the 3DS asks
+`Allow 192.168.1.20 to use 3DS Web Server?` before a phone or PC browses, downloads, or sends:
+
+| Setting | Yes lasts |
+|---|---|
+| **Ask once** (default) | For good: the 3DS remembers that browser, even after a restart or an address change |
+| **Ask each session** | Until 3DS Web Server closes |
+| **Allow all** | Never asks: every device on the network gets in |
+
+No blocks the device until 3DS Web Server closes, so a page that retries cannot keep asking. Opening
+the page itself never asks. While the 3DS waits for an answer, the page shows "Waiting for the 3DS:
+approve this device there if it asks."
+
+The page gives each browser a random key in a cookie; **Ask once** remembers that key in
+`sdmc:/ftb/webDevices.cfg` (up to 32 browsers, the oldest dropped first). Clearing the browser's
+site data, a different browser, or opening the page by another address (IP or `.local` name) asks
+again. **Settings > Forget 3DS Web Server devices** makes every browser ask again.
 
 Up to 16 devices can be allowed and 16 declined while the screen is open; after that, close and
-reopen Web Transfer. **Allow all** lets every device on the network in without asking.
+reopen 3DS Web Server.
 
 Approving a device is separate from [confirming uploads](#confirming-uploads).
 
 ## Sending to the 3DS
 
-The page has two tabs: **Send to 3DS** and **Download from 3DS**. On the Send to 3DS tab, the
-**Save | Install** switch decides what happens to files and links. The page remembers the tab, the
-switch, the folder, and the last download folder.
+The page has two tabs: **Send to 3DS** and **Download from 3DS**. The Send to 3DS tab shows the SD
+card like an FTB list on the 3DS top screen: the path on top, the folders and files of the open
+folder, and the SD card's free space at the bottom. Tap a folder to open it and **..** to go back.
+Files and saved links go to the open folder. The page remembers the tab and the last folder of each.
 
-| Sent | Save (default) | Install |
+| Sent | Add files, drop, Save links | Install CIA, Install links |
 |---|---|---|
 | CIA | Saved to the folder | Installed straight from the network, with no copy on the SD card |
 | Ticket (`.tik`, `.cetk`) | Saved to the folder | Installed as a ticket |
@@ -45,25 +57,20 @@ switch, the folder, and the last download folder.
 | Any other file | Saved to the folder | Saved to the folder |
 | Link (URL) | Downloaded into the folder | Downloaded and installed like [Remote Install](Remote-Install#what-it-installs) |
 
-**Save to** (in Install mode **Other files save to**) is the SD folder. Type it, or press
-**Browse**. The SD browser looks like an FTB list on the 3DS top screen: the path on top, the SD
-card's free space at the bottom. Tap a folder to open it, **..** to go back, and
-**&lt;use this folder&gt;** to pick it. A typed folder that does not exist yet is made when the first
-file is saved.
-
 ### Files
 
-1. Press **Choose files** or **Choose folder**, or drop files and folders on the page (on a PC). A
-   folder keeps its layout under the chosen SD folder.
-2. The list shows each file and its size. In Install mode, files that will install are tagged
-   **installs**. **x** removes one file, **Clear** removes all.
-3. Press the button, which says what will happen: **Save 3 files to /cia/**, **Install 3 files**,
-   or **Install 2, save 1 to /cia/**.
+- **Add files** picks files and saves them in the open folder.
+- On a PC, drop files or folders on the SD list to save them there. A dropped folder keeps its
+  layout under the open folder.
+- **Install CIA** picks CIA, ticket, and 3DSX files and installs them.
+
+Sending starts as soon as the files are picked or dropped, after the [checks below](#already-there)
+and the [3DS's confirmation](#confirming-uploads). The list refreshes when the batch ends.
 
 ### Links
 
-Paste one or more links and press **Save links to /cia/** or **Install links**. A saved link is
-named after the last part of its address: `https://example.com/dl/a%20b.cia?x=1` saves as
+Paste one or more links and press **Save links** (into the open folder) or **Install links**. A
+saved link is named after the last part of its address: `https://example.com/dl/a%20b.cia?x=1` saves as
 `a b.cia`. A link with no file name in its address cannot be saved, and two links that would save
 under the same name are refused.
 
@@ -73,7 +80,7 @@ Before anything is sent, the page asks the 3DS what already exists and shows wha
 
 - **Already on the SD card:** files or saved links whose name is taken in the folder. **Replace**
   overwrites them.
-- **Already installed** (Install mode): CIAs whose title is installed, with the installed and the
+- **Already installed** (Install CIA): CIAs whose title is installed, with the installed and the
   sent version, and 3DSX files whose `/3ds/<name>/<name>.3dsx` exists. **Reinstall** sends them
   anyway.
 
@@ -83,7 +90,7 @@ Before anything is sent, the page asks the 3DS what already exists and shows wha
 > Reinstalling a CIA deletes the installed copy first, as FBI does. Its save data may be deleted
 > too: back it up with [Checkpoint](https://github.com/BernardoGiordano/Checkpoint) first.
 
-Install-mode links cannot be checked ahead, so for them the 3DS itself asks, in red, before
+Installed links cannot be checked ahead, so for them the 3DS itself asks, in red, before
 reinstalling a title that is already installed. A CIA whose header the page cannot read is not
 checked and installs over the old title without asking.
 
@@ -96,7 +103,7 @@ The console asks once per batch, for example `192.168.1.20 sends 6 files (2.1 Gi
 
 > [!WARNING]
 > With **Accept uploads without asking** on, every approved device (every device on the network with
-> **Allow all**) can install titles and write files to the SD card while Web Transfer is open. A batch
+> **Allow all**) can install titles and write files to the SD card while 3DS Web Server is open. A batch
 > that writes `boot.firm` or anything under `luma` or `Nintendo 3DS` always asks, in red.
 
 ## Downloading from the 3DS
@@ -126,8 +133,9 @@ install.
 
 Links can also come from a script:
 `curl -H "X-FTB: 1" -H "Content-Type: application/json" -d '{"links":["https://example.com/a.cia"],"install":true}' http://<3DS IP>/offer`.
-Without `"install":true` the links are saved to `"dest"` (default `/`). With **Approve new** on, the
-3DS asks to approve the script's computer on its first request.
+Without `"install":true` the links are saved to `"dest"` (default `/`). Unless **Allow all** is on,
+the 3DS asks to approve the script's computer on its first request; a script sends no device key, so
+the approval lasts until 3DS Web Server closes.
 
 ## Limits
 

@@ -1,5 +1,5 @@
 Browse the SD card: copy, paste, rename, delete, make folders, and install CIAs and tickets. It is the
-same screen as FBI's SD browser (also under **FBI Legacy** > **SD**).
+same screen as FBI's SD browser (also under **Other FBI Legacy** > **SD**).
 
 ## Keys
 
@@ -35,7 +35,7 @@ nothing is deleted.
 
 ## Other storage
 
-**FBI Legacy** opens the same browser on CTR NAND, TWL NAND, TWL Photo, and TWL Sound, and the Title
+**Other FBI Legacy** opens the same browser on CTR NAND, TWL NAND, TWL Photo, and TWL Sound, and the Title
 Manager's **Browse Save Data** opens it on a save. While [System Changes](System-Changes) is off,
 CTR NAND, TWL NAND, system save data, and shared extra data open as **Files (Read-only)**: only
 Copy, Copy all contents, and installs are offered.
