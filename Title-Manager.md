@@ -77,6 +77,10 @@ A on a title opens the same actions as FBI's Titles screen:
 
 Deleting system titles is blocked while [System Changes](System-Changes) is off.
 
+**Import Save Data** refuses a `.sav` larger than the cart's save chip, and asks first when it is
+smaller (only the start of the cart save would be replaced). **Export Save Data** keeps the previous
+export until the new one is complete.
+
 ## Title cache
 
 With **Settings** > **Title cache** on (the default), FTB saves the list to `sdmc:/ftb/cache/`. The

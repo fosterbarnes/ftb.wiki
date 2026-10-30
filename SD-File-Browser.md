@@ -19,12 +19,15 @@ The first row, **\<current directory\>**, holds the actions for the folder you a
 | A file | Delete, Rename, Copy, Paste |
 | A CIA | also **Install CIA**, **Install and delete CIA** |
 | A ticket (`.tik`, `.cetk`) | also **Install ticket**, **Install and delete ticket** |
-| \<current directory\> | Copy all contents, Delete all contents, New folder, Delete, Rename, Copy, Paste |
+| \<current directory\> | Copy all contents, Delete all contents, New folder, Delete (not at the root), Rename, Copy, Paste |
 | \<current directory\> with CIAs | also **Install all CIAs**, **Install and delete all CIAs**, **Delete all CIAs** |
 | \<current directory\> with tickets | also **Install all tickets**, **Install and delete all tickets**, **Delete all tickets** |
 
 **Copy** puts a file or folder on the clipboard; **Copy all contents** puts the folder's contents on
-it. **Paste** copies the clipboard into the selected folder, with a progress bar.
+it. **Paste** copies the clipboard into the selected folder, with a progress bar. A file with the
+same name is replaced only once its new copy is complete (each file is written as `<name>.part`
+first), so a failed or cancelled paste keeps the old file. Paste refuses a clipboard folder that
+holds paths too long to copy, instead of leaving them out.
 
 Paste refuses the source folder and a copied folder's own subfolders, to prevent copying a file
 over itself. This check compares paths across storage too: if a valid cross-storage paste is
@@ -41,5 +44,6 @@ nothing is deleted.
 
 **Other FBI Legacy** opens the same browser on CTR NAND, TWL NAND, TWL Photo, and TWL Sound, and the Title
 Manager's **Browse Save Data** opens it on a save. While [System Changes](System-Changes) is off,
-CTR NAND, TWL NAND, system save data, and shared extra data open as **Files (Read-only)**: only
-Copy, Copy all contents, and installs are offered.
+CTR NAND, TWL NAND, system save data, a system title's save data, shared extra data, and the HOME
+Menu's extra data open as **Files (Read-only)**: only Copy, Copy all contents, and installs are
+offered.

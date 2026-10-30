@@ -17,8 +17,9 @@ The first row is **\<all CIAs\>**; the top screen shows how many CIAs the list h
 size. Every other row is one CIA, sorted by name, with its icon, title, and size on the top screen.
 Hidden files and folders are skipped. While the list loads, the top screen shows
 "Scanning CIA folders", then "Reading CIAs N / M"; actions open once loading is done.
-An unreadable subfolder is skipped so the other folders can still be scanned. An error reading
-the configured folder itself, or running out of memory, still stops the scan.
+An unreadable folder or subfolder is skipped so the other folders can still be scanned; an error
+reading a configured folder itself is shown after the scan. Running out of memory still stops the
+scan.
 
 | Key | Action |
 |---|---|

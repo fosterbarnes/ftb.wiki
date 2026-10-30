@@ -38,15 +38,26 @@ Copy `FTB.3dsx` to `sdmc:/3ds/` and start it from the Homebrew Launcher.
 ## Updating
 
 **Update** in the main menu checks the latest GitHub release and offers it only when it is newer
-than the version you are running. The CIA build installs the new `FTB.cia`; the 3DSX build replaces
-its own `.3dsx` file with the new `FTB.3dsx`. FTB then restarts itself. If it cannot (for example a
-3DSX started without Luma3DS's Homebrew Launcher loader), it says "Restart FTB to finish".
+than the version you are running. B cancels the check. The CIA build installs the new `FTB.cia`;
+the 3DSX build replaces its own `.3dsx` file with the new `FTB.3dsx`. FTB then restarts itself. If it
+cannot (for example a 3DSX started without Luma3DS's Homebrew Launcher loader), it says "Restart FTB
+to finish".
+
+Two builds only report the new version instead of installing it:
+
+- Running from a game card: install `FTB.cia` or update the card yourself.
+- A 3DSX that was not started from the SD card (for example sent with 3dslink): launch `FTB.3dsx`
+  from the SD card to update it.
 
 Settings, CIA folders, and the title cache stay as they are across updates.
 
 The 3DSX download finishes in a `.part` file before it is copied over the running file, so an
 interrupted download leaves the old version intact. An SD error during the final copy can still
 damage the destination; if that copy fails, the complete `.part` file is kept for recovery.
+
+> [!WARNING]
+> Like FBI, FTB does not check HTTPS certificates or verify downloaded files. Update and install
+> from URLs only on a network you trust.
 
 ## Uninstall
 

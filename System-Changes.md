@@ -15,10 +15,12 @@ booting. Most people never need any of it, so FTB locks it unless you ask.
 | Delete a system title, or a system title and its ticket | Blocked ("... is locked") |
 | Delete a system title's ticket | Blocked. **Delete Unused Tickets** keeps system tickets and says how many it kept. |
 | Delete system save data | Blocked |
-| Delete shared extra data | Blocked |
+| Delete shared extra data, or the HOME Menu's own extra data | Blocked |
+| Delete a pending system title | Blocked. **Delete all pending titles** keeps system ones and says how many it kept. |
+| Import or delete a system title's secure value | Blocked |
 | Install a ticket for a system title | Blocked |
 | Install a system title's CIA (installer, file browser, URL) | Blocked; **Install all** skips them and counts them |
-| CTR NAND, TWL NAND, system saves, shared extra data in the file browser | Read-only: only Copy, Copy all contents, and installs |
+| CTR NAND, TWL NAND, system saves, a system title's save data, shared extra data, and the HOME Menu's extra data in the file browser | Read-only: only Copy, Copy all contents, and installs |
 
 Your own games, saves, extra data, and tickets are never locked.
 

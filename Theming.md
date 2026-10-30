@@ -17,8 +17,9 @@ FBI never had (touch buttons, Title Manager icons); an FBI theme leaves those as
 
 ## Images
 
-PNG only. Keep each file's size the same as FTB's built-in one unless you know the screen stretches
-it.
+PNG only, at most 1024 pixels wide and tall; a larger or unreadable file is ignored and FTB's own
+image is used. Keep each file's size the same as FTB's built-in one unless you know the screen
+stretches it.
 
 | File | Used for |
 |---|---|
@@ -63,6 +64,6 @@ order). For example `FF3643F4` is the red `#F44336`. Keys ignore letter case.
 | `textdim` | Title Manager icon list detail lines | `text` |
 | `warning` | System changes warnings | `ftperror`, then `text` |
 
-Keys without a fallback have no color when missing. If your theme's `textcolor.cfg` lacks one of
-them, copy the line from FTB's built-in
-[`textcolor.cfg`](https://github.com/fosterbarnes/FTB/blob/main/romfs/textcolor.cfg).
+Keys without a fallback keep FTB's built-in color from
+[`textcolor.cfg`](https://github.com/fosterbarnes/FTB/blob/main/romfs/textcolor.cfg) when your
+theme's file lacks them.
