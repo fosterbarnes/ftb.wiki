@@ -91,20 +91,37 @@ Before anything is sent, the page asks the 3DS what already exists and shows wha
 > too: back it up with [Checkpoint](https://github.com/BernardoGiordano/Checkpoint) first.
 
 Installed links cannot be checked ahead, so for them the 3DS itself asks, in red, before
-reinstalling a title that is already installed. A CIA whose header the page cannot read is not
-checked and installs over the old title without asking.
+reinstalling a title that is already installed, unless the sender is
+[trusted](#trusted-devices). A CIA whose header the page cannot read is not checked and installs
+over the old title without asking.
 
 ## Confirming uploads
 
 The console asks once per batch, for example `192.168.1.20 sends 6 files (2.1 GiB). Install 2, save
 4 to /3ds/.` The top screen lists the first names. Declining sends nothing.
 
-**Accept uploads without asking** in [Settings](Settings) skips this question.
+**Accept uploads without asking** in [Settings](Settings) skips this question for every approved
+device, and [trusted devices](#trusted-devices) never get it.
 
 > [!WARNING]
 > With **Accept uploads without asking** on, every approved device (every device on the network with
 > **Allow all**) can install titles and write files to the SD card while 3DS Web Server is open. A batch
 > that writes `boot.firm` or anything under `luma` or `Nintendo 3DS` always asks, in red.
+
+### Trusted devices
+
+With **Allow all**, or with **Ask once** for a browser the 3DS already remembers, sends and installs
+from that browser run without any prompt on the 3DS:
+
+- no batch confirmation,
+- no "already installed, reinstall?" question for installed links,
+- no "intended for New 3DS systems" question on an Old 3DS,
+- no Success popup when the batch ends (the 3DS log and the page still show every result).
+
+Still asked or shown on the 3DS: the red warnings (writes to `boot.firm`, `luma`, or
+`Nintendo 3DS`, and system titles when [System Changes](System-Changes) is on), and the failure
+popup when something in the batch failed. Devices allowed with **Ask each session** keep every
+prompt.
 
 ## Downloading from the 3DS
 
