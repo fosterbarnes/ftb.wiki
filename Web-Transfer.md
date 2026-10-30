@@ -45,8 +45,10 @@ page remembers the switch, the folder, and the last download folder.
 | Link (URL) | Downloaded into the folder | Downloaded and installed like [Remote Install](Remote-Install#what-it-installs) |
 
 **Save to** (in Install mode **Other files save to**) is the SD folder. Type it, or press
-**Browse**: tap a folder to open it, **Up** to go back, and **Use this folder** to pick it. A typed
-folder that does not exist yet is made when the first file is saved.
+**Browse**. The SD browser looks like an FTB list on the 3DS top screen: the path on top, the SD
+card's free space at the bottom. Tap a folder to open it, **..** to go back, and
+**&lt;use this folder&gt;** to pick it. A typed folder that does not exist yet is made when the first
+file is saved.
 
 ### Files
 
@@ -100,7 +102,7 @@ The console asks once per batch, for example `192.168.1.20 sends 6 files (2.1 Gi
 
 1. Open **Download from 3DS** at the bottom of the page. The SD card's folders and files load the
    first time it opens; this is when the 3DS asks to approve the device, if it has not yet.
-2. Tap folders to open them and **Up** to go back.
+2. Tap folders to open them and **..** to go back.
 3. Tick files, or **Select all files**. The button shows how many and their total size.
 4. Press **Download**. Each file is its own browser download, one after another; the 3DS top screen
    shows the progress, and B cancels the current file.
