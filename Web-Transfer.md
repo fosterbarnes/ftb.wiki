@@ -33,8 +33,9 @@ Approving a device is separate from [confirming uploads](#confirming-uploads).
 
 ## Sending to the 3DS
 
-The **Save | Install** switch at the top of the page decides what happens to files and links. The
-page remembers the switch, the folder, and the last download folder.
+The page has two tabs: **Send to 3DS** and **Download from 3DS**. On the Send to 3DS tab, the
+**Save | Install** switch decides what happens to files and links. The page remembers the tab, the
+switch, the folder, and the last download folder.
 
 | Sent | Save (default) | Install |
 |---|---|---|
@@ -100,7 +101,7 @@ The console asks once per batch, for example `192.168.1.20 sends 6 files (2.1 Gi
 
 ## Downloading from the 3DS
 
-1. Open **Download from 3DS** at the bottom of the page. The SD card's folders and files load the
+1. Open the **Download from 3DS** tab. The SD card's folders and files load the
    first time it opens; this is when the 3DS asks to approve the device, if it has not yet.
 2. Tap folders to open them and **..** to go back.
 3. Tick files, or **Select all files**. The button shows how many and their total size.
