@@ -14,6 +14,7 @@ is that their system actions follow the [System Changes](System-Changes) lock.
 | Tickets | Every installed ticket. **Delete Ticket**, or **Delete Unused Tickets** (tickets with no installed title). |
 | Ext Save Data | Extra data of installed titles. **Browse User Save Data**, **Browse SpotPass Save Data**, **Delete Save Data**. |
 | System Save Data | Save data of system modules. **Browse Save Data**, **Delete Save Data**. |
+| Receive URLs over the network | FBI's network install for `servefiles.py`, `sendurls.py`, and Boop |
 
 The NAND browsers ask a warning first when System changes is on, and open read-only when it is
 off.
@@ -28,3 +29,16 @@ behind.
 
 A title stays pending when its install stopped halfway, for example when the console lost power.
 Deleting pending titles is safe; reinstall the title afterwards.
+
+## Receive URLs over the network
+
+Waits on port 5000 for FBI's PC tools and shows the 3DS IP to give them. `FTB.zip` includes
+`servefiles` (needs [Python](https://www.python.org/downloads/)):
+
+- `python servefiles.py <3DS IP> <file or folder>`: serves CIA, ticket, and 3DSX files from the PC.
+- `python sendurls.py <3DS IP> <url> ...`: sends links.
+- On Windows, drag CIAs or a folder onto `drop cias or folder here.bat`.
+
+Each batch asks before it installs, then installs like [Remote Install](Remote-Install#what-it-installs).
+B leaves. The [FTP Server](FTP-Server) also uses port 5000; they are separate screens, so only one
+runs at a time. To send any file from a browser, use [Receive](Receive).

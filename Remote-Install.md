@@ -31,6 +31,6 @@ A single request can hold up to 128 URLs.
 
 ## From a PC
 
-**Receive URLs over the network** moved to [Receive](Receive) in the main menu, which also takes
-files from a browser and from `ftbsend.py`. `servefiles.py`, `sendurls.py`, and Boop work with it
-as they did with FBI.
+To send links or files from a browser, use [Receive](Receive). FBI's
+**Receive URLs over the network**, for `servefiles.py`, `sendurls.py`, and Boop, is in
+[FBI Legacy](FBI-Legacy#receive-urls-over-the-network).

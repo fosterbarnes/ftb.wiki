@@ -17,7 +17,7 @@ Every [release](https://github.com/fosterbarnes/FTB/releases) has the same four 
 | `FTB.cia` | Installs FTB to the HOME Menu. Use this one unless you have a reason not to. |
 | `FTB.3dsx` | Homebrew Launcher version. Nothing is installed. |
 | `FTB.3ds` | Cart image, for loaders that take a `.3ds` file. |
-| `FTB.zip` | All of the above plus `servefiles` (see [Remote Install](Remote-Install#from-a-pc)). |
+| `FTB.zip` | All of the above plus `servefiles` (see [FBI Legacy](FBI-Legacy#receive-urls-over-the-network)). |
 
 ## Install the CIA
 
