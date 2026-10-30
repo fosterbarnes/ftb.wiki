@@ -117,7 +117,8 @@ misses load; a file is rewritten only after a complete pass that changed somethi
 - `source/app/settings.c` stores `sdmc:/ftb/settings.cfg`. Add an on/off setting with a field in
   `ftb_settings` and a row in `settings_bools`; a choice with a row in `settings_choices` (single
   digit, below its count). `settings_set()` replaces and saves the whole struct. Saves go through
-  `fs_write_file_safe` (write `<path>.tmp`, then replace).
+  `fs_write_file_safe` (write `<path>.tmp`, then replace); loads go through `fs_open_file_safe`,
+  which uses a leftover `<path>.tmp` when `<path>` is missing.
 - `source/app/resources.c` loads colors and textures from the `resources_colors` and
   `resources_textures` tables; add new keys and art there under new names.
 - SD paths live in `source/app/paths.h`.

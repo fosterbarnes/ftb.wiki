@@ -20,7 +20,9 @@ it.
 
 FTB writes `settings.cfg`, `ciaFolders.cfg`, `webDevices.cfg`, and the cache files through a
 temporary `<name>.tmp` file and then replaces the old one, so a power cut while saving keeps the old
-file. A leftover `.tmp` file is safe to delete.
+file. If the power cut lands between removing the old file and renaming the new one, FTB reads the
+leftover `.tmp` file in its place the next time it opens that file. A leftover `.tmp` file next to
+its real file is safe to delete.
 
 ## sdmc:/fbi/ (shared with FBI)
 
