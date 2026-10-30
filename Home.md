@@ -1,5 +1,6 @@
 **FTB** is a dark-themed 3DS title manager forked from [FBI](https://github.com/Steveice10/FBI) 2.6.1.
-It adds a CIA installer, a faster Title Manager, a built-in FTP server, and a safety lock on system
+It adds a CIA installer, a faster Title Manager, a built-in FTP server, a
+[3DS Web Server](3DS-Web-Server) for browser transfers, in-app updates, and a safety lock on system
 changes. FTB installs next to FBI: both can stay on the console.
 
 > [!NOTE]
