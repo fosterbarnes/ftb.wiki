@@ -25,7 +25,7 @@ wrong.
 ## Get the source
 
 ```
-git clone --recurse-submodules https://github.com/fosterbarnes/FTB.git
+git clone --recurse-submodules https://github.com/fosterbarnes/ftb.git
 ```
 
 `buildtools/` is Steveice10's build system as a submodule. Never edit it; override things from the

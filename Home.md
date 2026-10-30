@@ -47,5 +47,5 @@ START exits FTB from the main menu.
 ## Help
 
 - Common questions: [FAQ](FAQ)
-- Something broken: [Troubleshooting](Troubleshooting), then [open an issue](https://github.com/fosterbarnes/FTB/issues)
+- Something broken: [Troubleshooting](Troubleshooting), then [open an issue](https://github.com/fosterbarnes/ftb/issues)
 - Build FTB or change its code: [Building](Building) and [Architecture](Architecture)

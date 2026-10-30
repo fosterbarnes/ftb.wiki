@@ -35,10 +35,10 @@ network you do not trust, set a user and password first. See
 
 The built-in FTP server, ftpd, is GPL v3, so FTB's binaries are too. FBI's own code keeps its MIT
 license; see
-[LICENSE.txt](https://github.com/fosterbarnes/FTB/blob/main/LICENSE.txt).
+[LICENSE.txt](https://github.com/fosterbarnes/ftb/blob/main/LICENSE.txt).
 
 ## How do I report a bug?
 
-[Open an issue](https://github.com/fosterbarnes/FTB/issues/new) with your FTB version
+[Open an issue](https://github.com/fosterbarnes/ftb/issues/new) with your FTB version
 (**Settings** > **About**), what you did, and the full error text. For FTP problems, **Y** >
 **Upload Log** on the FTP screen makes a shareable link to the log.

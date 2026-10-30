@@ -42,7 +42,7 @@ assets from an older build cannot ship under a new tag.
 
 ## What the updater needs
 
-The in-app updater reads `https://api.github.com/repos/fosterbarnes/FTB/releases/latest`. For it to
+The in-app updater reads `https://api.github.com/repos/fosterbarnes/ftb/releases/latest`. For it to
 work:
 
 - The release tag must be `v<major>.<minor>.<micro>`. A malformed tag shows an error instead of an

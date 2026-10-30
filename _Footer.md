@@ -1,1 +1,1 @@
-[Home](Home) · [README](https://github.com/fosterbarnes/FTB#readme) · [Releases](https://github.com/fosterbarnes/FTB/releases) · Something wrong on this page? [Open an issue](https://github.com/fosterbarnes/FTB/issues/new)
+[Home](Home) · [README](https://github.com/fosterbarnes/ftb#readme) · [Releases](https://github.com/fosterbarnes/ftb/releases) · Something wrong on this page? [Open an issue](https://github.com/fosterbarnes/ftb/issues/new)

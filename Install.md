@@ -10,7 +10,7 @@ What FTB needs, how to install it, how it updates, and how to remove it.
 
 ## Downloads
 
-Every [release](https://github.com/fosterbarnes/FTB/releases) has the same four files:
+Every [release](https://github.com/fosterbarnes/ftb/releases) has the same four files:
 
 | File | What it is |
 |---|---|
@@ -24,7 +24,7 @@ Every [release](https://github.com/fosterbarnes/FTB/releases) has the same four 
 Pick one:
 
 - **QR code:** in FBI (or another FTB), open **Remote Install** > **Scan QR Code** and scan the code
-  in the [README](https://github.com/fosterbarnes/FTB#download).
+  in the [README](https://github.com/fosterbarnes/ftb#download).
 - **URL:** in FBI or FTB, **Remote Install** > **Manually enter URLs** and type the `FTB.cia` link
   from the release page.
 - **SD card:** copy `FTB.cia` to the SD card, then install it with FBI or another CIA installer.

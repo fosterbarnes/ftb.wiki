@@ -7,7 +7,7 @@ At launch FTB loads each theme file from `sdmc:/ftb/theme/` and falls back to it
 any file that is not there. A custom PNG that cannot be decoded also uses the built-in image.
 A theme can replace one image or all of them. Restart FTB to see changes.
 
-FTB's built-in files are in [`romfs/`](https://github.com/fosterbarnes/FTB/tree/main/romfs) in the
+FTB's built-in files are in [`romfs/`](https://github.com/fosterbarnes/ftb/tree/main/romfs) in the
 repo; copy them as a starting point.
 
 ## Using an FBI theme
@@ -65,5 +65,5 @@ order). For example `FF3643F4` is the red `#F44336`. Keys ignore letter case.
 | `warning` | System changes warnings | `ftperror`, then `text` |
 
 Keys without a fallback keep FTB's built-in color from
-[`textcolor.cfg`](https://github.com/fosterbarnes/FTB/blob/main/romfs/textcolor.cfg) when your
+[`textcolor.cfg`](https://github.com/fosterbarnes/ftb/blob/main/romfs/textcolor.cfg) when your
 theme's file lacks them.

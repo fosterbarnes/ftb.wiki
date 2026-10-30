@@ -1,7 +1,7 @@
 How this wiki is laid out, so pages stay easy to find and consistent.
 
 The wiki is the source of truth for how FTB works. The
-[README](https://github.com/fosterbarnes/FTB#readme) is the short pitch and links here; when a
+[README](https://github.com/fosterbarnes/ftb#readme) is the short pitch and links here; when a
 feature changes, update its page.
 
 ## Layout
@@ -32,5 +32,5 @@ feature changes, update its page.
 
 ## Editing
 
-Clone `https://github.com/fosterbarnes/FTB.wiki.git`, edit, commit, and push. Edits in the browser
+Clone `https://github.com/fosterbarnes/ftb.wiki.git`, edit, commit, and push. Edits in the browser
 work too. Only collaborators can edit.

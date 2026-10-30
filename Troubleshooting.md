@@ -1,5 +1,5 @@
 Find your error below. If it is not listed,
-[open an issue](https://github.com/fosterbarnes/FTB/issues/new) with the full error text (the code,
+[open an issue](https://github.com/fosterbarnes/ftb/issues/new) with the full error text (the code,
 level, summary, module, and description lines) and your FTB version (**Settings** > **About**).
 
 ## Reading an error
