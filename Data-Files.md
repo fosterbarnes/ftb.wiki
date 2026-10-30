@@ -14,6 +14,8 @@ it.
 | `theme/` | Your [theme](Theming) files | Yes: FTB's built-in look returns |
 | `lasturls` | The last [Remote Install](Remote-Install) request | Yes: same as **Forget last request** |
 | `nand/NAND_<date>_<time>.bin` | NAND images from [Dump NAND](FBI-Legacy#dump-nand) | Only if you have another backup |
+| `webtransfer.pem` | The key and self-signed certificate [Web Transfer](Web-Transfer) uses to send `https://` visits to its `http://` page | Yes: a new one is made, and browsers warn about it once more |
+| `receive.pem` | The same, from versions before Web Transfer was named (v0.0.39 to v0.0.41); no longer used | Yes |
 
 FTB writes `settings.cfg`, `ciaFolders.cfg`, and the cache files through a temporary `<name>.tmp`
 file and then replaces the old one, so a power cut while saving keeps the old file. A leftover
@@ -35,7 +37,8 @@ FBI's theme folder, `sdmc:/fbi/theme/`, is not shared: FTB reads its theme from 
 ## Other
 
 - `sdmc:/3ds/<name>/` holds 3DSX and SMDH files installed through [Remote Install](Remote-Install)
-  or [Receive](Receive).
-- `<file>.part` next to a file sent through [Receive](Receive) is an unfinished transfer. Receive
-  removes it when a transfer fails; one left behind (power lost mid-transfer) is safe to delete.
+  or [Web Transfer](Web-Transfer).
+- `<file>.part` next to a file sent through [Web Transfer](Web-Transfer) is an unfinished transfer.
+  Web Transfer removes it when a transfer fails; one left behind (power lost mid-transfer) is safe to
+  delete.
 - `sdmc:/3ds/FTB.3dsx`, or wherever you put it, is the 3DSX build; **Update** replaces that file.

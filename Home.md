@@ -13,8 +13,9 @@ changes. FTB installs next to FBI: both can stay on the console.
    [CIA Installer](CIA-Installer).
 3. **Manage titles:** open **Title Manager** to browse, launch, or delete what is installed. See
    [Title Manager](Title-Manager).
-4. **Move files over Wi-Fi:** open **Receive** and send from a phone or PC browser (see
-   [Receive](Receive)), or open **FTP Server** and connect from a PC (see [FTP Server](FTP-Server)).
+4. **Move files over Wi-Fi:** open **Web Transfer** and use a phone or PC browser (see
+   [Web Transfer](Web-Transfer)), or open **FTP Server** and connect from a PC (see
+   [FTP Server](FTP-Server)).
 
 ## Main menu
 
@@ -24,7 +25,7 @@ changes. FTB installs next to FBI: both can stay on the console.
 | Title Manager | Installed titles as a grid, list, or icon list | [Title Manager](Title-Manager) |
 | SD File Browser | Browse, copy, rename, delete, and install from the SD card | [SD File Browser](SD-File-Browser) |
 | FTP Server | Transfer files to and from the SD card over Wi-Fi | [FTP Server](FTP-Server) |
-| Receive | Install and save links and files sent from a phone or PC browser | [Receive](Receive) |
+| Web Transfer | Send files and links from a phone or PC browser, or download SD files to it | [Web Transfer](Web-Transfer) |
 | Remote Install | Install from a typed URL or a QR code | [Remote Install](Remote-Install) |
 | FBI Legacy | FBI's original screens: Titles, NAND, tickets, save data | [FBI Legacy](FBI-Legacy) |
 | Update | Downloads and installs a newer FTB | [Install](Install#updating) |

@@ -8,7 +8,8 @@
 | Time format | 12-hour | Clock in the top bar: 12-hour (11:16 PM) or 24-hour (23:16) |
 | Date format | MM/DD/YY | Date in the top bar: month first or day first (DD/MM/YY) |
 | CIA folders | | Folders the [CIA Installer](CIA-Installer#cia-folders) scans |
-| Receive without asking | Off | [Receive](Receive#confirming) starts each batch without a prompt. Writes to `boot.firm`, `luma`, and `Nintendo 3DS` still ask. |
+| Web Transfer devices | Approve new | Who can browse, download, and send while [Web Transfer](Web-Transfer#approving-devices) is open. Approve new: the 3DS asks once for each new phone or PC; approvals last until the screen closes. Allow all: anyone on your network, without asking. |
+| Accept uploads without asking | Off | [Web Transfer](Web-Transfer#confirming-uploads) starts each upload without a prompt. Writes to `boot.firm`, `luma`, and `Nintendo 3DS` still ask. |
 | System changes | Off | The safety lock on system titles, tickets, saves, and NAND. See [System Changes](System-Changes). |
 | About | | Version, build type (CIA or 3DSX), install location, data folder, credits, and licenses |
 

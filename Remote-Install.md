@@ -1,5 +1,5 @@
 Install from links, typed or scanned as a QR code, without copying files to the SD card first. To
-send links or files from a phone or PC, use [Receive](Receive).
+send links or files from a phone or PC, use [Web Transfer](Web-Transfer).
 
 ## What it installs
 
@@ -31,6 +31,6 @@ A single request can hold up to 128 URLs.
 
 ## From a PC
 
-To send links or files from a browser, use [Receive](Receive). FBI's
+To send links or files from a browser, use [Web Transfer](Web-Transfer). FBI's
 **Receive URLs over the network**, for `servefiles.py`, `sendurls.py`, and Boop, is in
 [FBI Legacy](FBI-Legacy#receive-urls-over-the-network).

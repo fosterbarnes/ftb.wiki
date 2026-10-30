@@ -41,4 +41,4 @@ Waits on port 5000 for FBI's PC tools and shows the 3DS IP to give them. `FTB.zi
 
 Each batch asks before it installs, then installs like [Remote Install](Remote-Install#what-it-installs).
 B leaves. The [FTP Server](FTP-Server) also uses port 5000; they are separate screens, so only one
-runs at a time. To send any file from a browser, use [Receive](Receive).
+runs at a time. To send any file from a browser, use [Web Transfer](Web-Transfer).
