@@ -143,6 +143,10 @@ A saved file is written as `<name>.part` and gets its real name only when every 
 a cut transfer never leaves a short file behind. Each file must be under 4 GiB, the largest file the
 SD card's FAT32 format holds, and one batch holds up to 1000 files or 128 links.
 
+3DSX and SMDH installs also finish downloading to a `.part` file before replacing the destination.
+A new transfer discards an existing matching `.part` file. If a final 3DSX/SMDH copy fails, its
+complete `.part` file is kept, though the destination may be damaged by that SD error.
+
 CIA and ticket installs follow the [System Changes](System-Changes) lock, the same as every other
 install.
 

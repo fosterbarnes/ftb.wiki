@@ -53,6 +53,10 @@ SELECT toggles the backlight only when pressed alone, so the Rosalina menu combo
 - **B** cancels.
 
 These settings can only be changed on the 3DS. FTP clients cannot change them.
+Applying settings disconnects existing clients so they must reconnect with the current login.
+
+Wildcard `NLST` listings are not supported. Clients should request a folder listing and filter
+the names locally.
 
 ## Security
 
@@ -64,6 +68,8 @@ These settings can only be changed on the 3DS. FTP clients cannot change them.
 
 - Clients only reach the SD card. Paths cannot leave it, and NAND is never exposed.
 - In active mode (`PORT`), the 3DS only connects back to the client's own address.
+- In passive mode (`PASV`), a data connection must come from the client's own address. A different
+  address fails that transfer; the client must request PASV again.
 
 ## Upload Log
 

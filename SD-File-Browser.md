@@ -26,6 +26,10 @@ The first row, **\<current directory\>**, holds the actions for the folder you a
 **Copy** puts a file or folder on the clipboard; **Copy all contents** puts the folder's contents on
 it. **Paste** copies the clipboard into the selected folder, with a progress bar.
 
+Paste refuses the source folder and a copied folder's own subfolders, to prevent copying a file
+over itself. This check compares paths across storage too: if a valid cross-storage paste is
+refused because both paths match, paste into a differently named folder instead.
+
 Ticket installs and CIA installs of system titles are blocked while
 [System Changes](System-Changes) is off.
 

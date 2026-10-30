@@ -44,6 +44,10 @@ its own `.3dsx` file with the new `FTB.3dsx`. FTB then restarts itself. If it ca
 
 Settings, CIA folders, and the title cache stay as they are across updates.
 
+The 3DSX download finishes in a `.part` file before it is copied over the running file, so an
+interrupted download leaves the old version intact. An SD error during the final copy can still
+damage the destination; if that copy fails, the complete `.part` file is kept for recovery.
+
 ## Uninstall
 
 Delete **FTB** in System Settings > Data Management, or in FBI's Titles screen. To also remove FTB's

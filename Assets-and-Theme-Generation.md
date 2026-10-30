@@ -53,9 +53,12 @@ python -P .scripts\genBanner.py <banner.blend> meta\banner_3ds.cgfx
 It exports the Blender scene to glTF with the newest installed Blender, converts it with
 [pycgfx](https://github.com/skyfloogle/pycgfx) (a pinned checkout in `%LOCALAPPDATA%\pycgfx`), and
 applies fixes from a hardware-tested banner converter (bone names, no skinning, matte materials,
-RGB565 textures). The scene needs a `COMMON` empty, a `world` empty under it (the axis HOME spins
+RGB565 textures). Materials are forced single-sided before conversion so pycgfx does not duplicate
+their vertices. This matches the old working banner's conversion path; the regenerated low-poly
+banner is a candidate fix for the HOME Menu freeze and still needs a real-console check.
+The scene needs a `COMMON` empty, a `world` empty under it (the axis HOME spins
 the model around), and the meshes under `world`. The output must stay under 512 KB; keep it near
-the hardware-tested 330-430 KB.
+the hardware-tested size budget or smaller. The current low-poly output is 263,208 bytes.
 
 The SMDH has the `extendedbanner` flag, which HOME Menu needs for a 3D banner. To go back to the flat
 banner, point `BANNER_IMAGE` in the `Makefile` at `meta/banner_3ds.png`.

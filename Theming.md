@@ -4,7 +4,8 @@ FBI themes work as they are.
 ## How it works
 
 At launch FTB loads each theme file from `sdmc:/ftb/theme/` and falls back to its built-in copy for
-any file that is not there. A theme can replace one image or all of them. Restart FTB to see changes.
+any file that is not there. A custom PNG that cannot be decoded also uses the built-in image.
+A theme can replace one image or all of them. Restart FTB to see changes.
 
 FTB's built-in files are in [`romfs/`](https://github.com/fosterbarnes/FTB/tree/main/romfs) in the
 repo; copy them as a starting point.
